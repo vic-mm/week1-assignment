@@ -1,0 +1,50 @@
+h1, h3 {
+        font-family: "Bellota Text", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+      }
+* {
+    font-family: "Bellota Text", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  body{
+    margin-left: 7%;
+    margin-right: 7%;
+  }
+nav {
+    background-color: rgb(247, 193, 214);
+  }
+
+  a{
+    line-height: 1.9;
+  }
+  article {
+    background-color: rgb(234, 198, 243);
+  }
+  aside {
+    background-color:rgb(241, 229, 202);
+  }
+  #footer-2{
+    background-color: lightcyan;
+    padding: 20px;
+  }
+  #header-1{
+    background-color: lightcyan;
+    padding: 1px;
+  }
+
+  #main {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    
+  }
+#main div{
+    flex: 1;
+    
+}
+section{
+    background-color: lightgrey;
+    margin: 1%;
+}
